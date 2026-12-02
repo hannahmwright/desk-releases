@@ -6,6 +6,15 @@
     <description>Desk updates</description>
     <language>en</language>
     <item>
+      <title>Desk 1.0.33</title>
+      <pubDate>Wed, 02 Dec 2026 12:43:42 -0500</pubDate>
+      <sparkle:version>156</sparkle:version>
+      <sparkle:shortVersionString>1.0.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Pictures copied from Notes, Pages, Mail and the like now go out with your email, and image files copied in Finder paste in. Start a T3 Code thread from any email, on this Mac or another of your machines.</p>]]></description>
+      <enclosure url="https://github.com/hannahmwright/desk-releases/releases/download/v1.0.33/Desk-1.0.33.zip" type="application/octet-stream" sparkle:edSignature="MwC99BYb5wR+4mpJQEaU1KV18bFgf2SXioANFKnpQ4dqVYUVyyEvvU8ByspeuNhAQYggvyMQSq1c4+MfDkNCAA==" length="15958287" />
+    </item>
+    <item>
       <title>Desk 1.0.32</title>
       <pubDate>Wed, 02 Dec 2026 08:39:20 -0500</pubDate>
       <sparkle:version>154</sparkle:version>
