@@ -6,6 +6,15 @@
     <description>Desk updates</description>
     <language>en</language>
     <item>
+      <title>Desk 1.0.34</title>
+      <pubDate>Thu, 03 Dec 2026 16:10:12 -0500</pubDate>
+      <sparkle:version>158</sparkle:version>
+      <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Veranote Task and T3 Code Thread buttons on every email (Done, To Do, Waiting and Later stay on the keyboard and right-click). A new-email button is always in the bottom bar. Start T3 Code Thread shows the right Mac, picks No project by default, and explains when T3 Code needs you to sign in again.</p>]]></description>
+      <enclosure url="https://github.com/hannahmwright/desk-releases/releases/download/v1.0.34/Desk-1.0.34.zip" type="application/octet-stream" sparkle:edSignature="gg7tbXzspE0x+CWlMKzuR4HqLlUKRJ3RrecJehv+Pl+Wqw+9ffHUi5pn68FYuS4rv2UKXyBpQCSP+zliNKxOCg==" length="15962658" />
+    </item>
+    <item>
       <title>Desk 1.0.33</title>
       <pubDate>Wed, 02 Dec 2026 12:43:42 -0500</pubDate>
       <sparkle:version>156</sparkle:version>
