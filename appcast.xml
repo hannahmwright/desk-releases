@@ -6,6 +6,15 @@
     <description>Desk updates</description>
     <language>en</language>
     <item>
+      <title>Desk 1.0.36</title>
+      <pubDate>Tue, 08 Dec 2026 23:14:45 -0500</pubDate>
+      <sparkle:version>165</sparkle:version>
+      <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new menu bar window: a month calendar, today&#x27;s meetings with Join buttons (right-click to copy the link), quick add, and your New and To Do mail. The menu bar shows your next meeting and New count. Also: dragging someone between To and Cc keeps their address, and Desk won&#x27;t send to a name that isn&#x27;t an email address.</p>]]></description>
+      <enclosure url="https://github.com/hannahmwright/desk-releases/releases/download/v1.0.36/Desk-1.0.36.zip" type="application/octet-stream" sparkle:edSignature="1LoiNbxV0PDPivpvGP+tbQfe3Yy5dDi1WLNc9EhsmyjPVxIWCdW1UP/i5xqW+ovKW0IsS68am6zb/fXz8mT4Bw==" length="16127262" />
+    </item>
+    <item>
       <title>Desk 1.0.35</title>
       <pubDate>Tue, 08 Dec 2026 15:00:38 -0500</pubDate>
       <sparkle:version>161</sparkle:version>
